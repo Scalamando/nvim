@@ -92,6 +92,7 @@ with final.pkgs.lib; let
     # language servers
     astro-language-server
     basedpyright
+    dart
     docker-compose-language-service
     dockerfile-language-server
     emmet-language-server
@@ -108,17 +109,18 @@ with final.pkgs.lib; let
     alejandra
     gofumpt
     gotools
+    ktlint
     oxfmt
-    prettier
     php84Packages.php-codesniffer
+    prettier
     rubyfmt
     ruff
     ruff
     sqruff
     stylua
-    vscode-langservers-extracted
-    typstyle
     typst
+    typstyle
+    vscode-langservers-extracted
     # cli dependencies
     fd
     fzf

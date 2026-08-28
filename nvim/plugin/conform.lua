@@ -34,6 +34,9 @@ require('conform').setup {
     typescript = { 'oxfmt', 'prettier', stop_after_first = true },
     typescriptreact = { 'oxfmt', 'prettier', stop_after_first = true },
     vue = { 'oxfmt', 'prettier', stop_after_first = true },
+    -- android
+    dart = { 'dart_format' },
+    kotlin = { 'ktlint' },
     -- golang
     go = { 'goimports', 'gofumpt' },
     -- lua
