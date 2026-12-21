@@ -92,7 +92,6 @@ with final.pkgs.lib; let
     # language servers
     astro-language-server
     basedpyright
-    dart
     docker-compose-language-service
     dockerfile-language-server
     emmet-language-server
@@ -109,7 +108,6 @@ with final.pkgs.lib; let
     alejandra
     gofumpt
     gotools
-    ktlint
     oxfmt
     php84Packages.php-codesniffer
     prettier
