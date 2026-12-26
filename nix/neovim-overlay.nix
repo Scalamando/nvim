@@ -14,6 +14,10 @@ with final.pkgs.lib; let
   # otherwise it could have an incompatible signature when applying this overlay.
   pkgs-locked = inputs.nixpkgs.legacyPackages.${pkgs.stdenv.hostPlatform.system};
 
+  # Temporary copy of NixOS/nixpkgs#607459; see ./vue-language-server.nix.
+  # Shadows pkgs.vue-language-server in extraPackages below.
+  vue-language-server = pkgs.callPackage ./vue-language-server.nix {};
+
   # This is the helper function that builds the Neovim derivation.
   mkNeovim = pkgs.callPackage ./mkNeovim.nix {
     inherit (pkgs-locked) wrapNeovimUnstable neovimUtils;
